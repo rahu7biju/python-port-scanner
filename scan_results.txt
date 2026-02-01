@@ -1,0 +1,5 @@
+
+[+] Port 902 OPEN | 220 VMware Authentication Daemon Version 1.10: SSL Required, ServerDaemonProtocol:SOAP, MKSDisplayProtocol:VNC , , NFCSSL supported/t,     
+[+] Port 912 OPEN | 220 VMware Authentication Daemon Version 1.0, ServerDaemonProtocol:SOAP, MKSDisplayProtocol:VNC , , ,
+[+] Port 135 OPEN | No banner
+[+] Port 445 OPEN | No banner
